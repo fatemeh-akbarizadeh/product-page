@@ -1,0 +1,45 @@
+:root{
+  --color-primary: #2755a0;
+  --color-primary-dark: #183566;
+  --color-primary-soft: #e9f0fc;
+  --color-accent: #e0343a;
+  --color-price: #d62839;
+  --color-text: #2b2f36;
+  --color-muted: #7b8494;
+  --color-border: #eeeff3;
+  --color-surface-soft: #f4f6fa;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+  --font-family: 'Vazirmatn Variable', system-ui, sans-serif;
+
+  --bs-primary: var(--color-primary);
+  --bs-primary-rgb: 39, 85, 160;
+  --bs-body-font-family: var(--font-family);
+  --bs-body-color: var(--color-text);
+  --bs-body-line-height: 1.7;
+  --bs-border-color: var(--color-border);
+  --bs-link-color: var(--color-primary);
+  --bs-link-color-rgb: 39, 85, 160;
+}
+
+a {
+  text-decoration: none;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+.btn-primary {
+  --bs-btn-bg: var(--color-primary);
+  --bs-btn-border-color: var(--color-primary);
+  --bs-btn-hover-bg: var(--color-primary-dark);
+  --bs-btn-hover-border-color: var(--color-primary-dark);
+  --bs-btn-active-bg: var(--color-primary-dark);
+  --bs-btn-active-border-color: var(--color-primary-dark);
+  --bs-btn-border-radius: var(--radius-md);
+}

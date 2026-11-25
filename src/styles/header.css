@@ -1,0 +1,143 @@
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.site-header-row {
+  min-height: 72px;
+  margin: 0 10px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+ 
+}
+.logo span{
+    font-weight: bold;
+}
+
+.logo img {
+  height: 36px;
+  width: auto;
+}
+
+.btn-category {
+  --bs-btn-padding-x: 1rem;
+  --bs-btn-padding-y: 0.4rem;
+  --bs-btn-font-size: 0.9rem;
+  --bs-btn-font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+}
+
+.search {
+  position: relative;
+  flex: 1 1 100%;
+  order: 5;
+}
+
+@media (min-width: 900px) {
+  .search {
+    flex: 1 1 0;
+    order: 0;
+  }
+}
+
+.search-input {
+  height: 44px;
+  padding-inline: 1.1rem 4.5rem;
+  font-size: 0.9rem;
+  background: var(--color-surface-soft);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+}
+
+.search-input:focus {
+  background: #fff;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 0.2rem rgba(var(--bs-primary-rgb), 0.15);
+}
+
+.search-input::-webkit-search-cancel-button {
+display: none;
+}
+
+.search-submit,
+.search-clear {
+  position: absolute;
+  inset-block: 0;
+  border: 0;
+  background: transparent;
+}
+.search-submit {
+  inset-inline-end: 0.4rem;
+  width: 40px;
+  color: var(--color-primary);
+  font-size: 1.1rem;
+}
+.search-clear {
+  inset-inline-end: 2.8rem;
+  width: 28px;
+  color: var(--color-muted);
+  font-size: 0.8rem;
+}
+.icon-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-width: 46px;
+  height: 46px;
+  padding: 0 0.75rem;
+  color: var(--color-primary-dark);
+  font-size: 1.35rem;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.icon-btn:hover {
+  color: var(--color-primary);
+  background: var(--color-surface-soft);
+}
+
+.icon-btn-bordered {
+  border-color: var(--color-border);
+}
+
+.icon-btn-city {
+  padding: 0 1rem;
+  color: var(--color-muted);
+}
+
+.city-label {
+  font-size: 0.85rem;
+}
+
+.cart-badge {
+  position: absolute;
+  top: 3px;
+  inset-inline-start: 3px;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 4px;
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: 17px;
+  text-align: center;
+  background: var(--color-accent);
+  border-radius: var(--radius-pill);
+}
+
+.site-header .dropdown-menu {
+  --bs-dropdown-border-radius: var(--radius-md);
+  --bs-dropdown-font-size: 0.875rem;
+  --bs-dropdown-link-active-bg: var(--color-primary);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}

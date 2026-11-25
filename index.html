@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> دارو ومکمل | فروشگاه اینترنتی</title>
+</head>
+
+<body>
+  <header class="site-header sticky-top">
+    <div class="container-xxl">
+      <div class="site-header-row d-flex flex-wrap align-items-center gap-2 gap-lg-3 py-2">
+        <div class="logo">
+          <span>LOREM IPSUM</span>
+          <img src="/images/Logo.webp" alt="">
+        </div>
+
+        <div class="dropdown">
+          <button class="btn btn-primary btn-category" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-list fs-5"></i>
+            <span class="d-none d-md-inline">دسته بندی کالاها</span>
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">داروهای گیاهی</a></li>
+            <li><a class="dropdown-item" href="#">مکمل‌ها و ویتامین‌ها</a></li>
+            <li><a class="dropdown-item" href="#">محصولات آرایشی و بهداشتی</a></li>
+            <li><a class="dropdown-item" href="#">تجهیزات پزشکی</a></li>
+            <li><a class="dropdown-item" href="#">مادر و کودک</a></li>
+          </ul>
+        </div>
+        <form class="search" role="search" a-search>
+          <input type="search" class="form-control search-input" placeholder="کالای مورد نظر خود را جستجو کنید ..."
+            aria-label="جستجوی کالا" autocomplete="off" />
+          <button type="button" class="search-clear" aria-label="پاک کردن جستجو" hidden>
+            <i class="bi bi-x-lg"></i>
+          </button>
+          <button type="submit" class="search-submit" aria-label="جستجو">
+            <i class="bi bi-search"></i>
+          </button>
+        </form>
+
+        <div class="d-flex align-items-center gap-1 gap-md-2 ms-auto">
+          <div class="dropdown">
+            <button class="icon-btn icon-btn-bordered icon-btn-city" type="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              <i class="bi bi-geo-alt"></i>
+              <span class="city-label d-none d-lg-inline">انتخاب شهر</span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><button type="button" class="dropdown-item city-item">تهران</button></li>
+              <li><button type="button" class="dropdown-item city-item">مشهد</button></li>
+              <li><button type="button" class="dropdown-item city-item">اصفهان</button></li>
+              <li><button type="button" class="dropdown-item city-item">شیراز</button></li>
+              <li><button type="button" class="dropdown-item city-item">کاشان</button></li>
+            </ul>
+          </div>
+          <a href="#" class="icon-btn icon-btn-bordered" aria-label="حساب کاربری">
+            <i class="bi bi-person"></i>
+          </a>
+          <a href="#" class="icon-btn" aria-label="سبد خرید">
+            <i class="bi bi-cart2"></i>
+            <span class="cart-badge">۰</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <main class="container-xxl">
+    <nav class="breadcrumb-wrapper" aria-label="مسیر صفحه">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item">
+          <a href="#">فروشگاه اینترنتی داروپ</a>
+        </li>
+
+        <li class="breadcrumb-item">
+          <a href="#"> داروهای گیاهی </a>
+        </li>
+
+        <li class="breadcrumb-item active" aria-current="page">
+          <a href="#"> دارو گیاهی یبوست </a>
+        </li>
+      </ol>
+    </nav>
+   
+    <section class="product-hero">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-12 col-md-5 col-lg-3">
+            <div class="gallery">
+              <div class="gallery-stage">
+                <div class="gallery-actions">
+                  <button type="button" class="action-btn js-favorite" aria-label="افزودن به علاقه‌مندی‌ها"
+                    aria-pressed="false"><i class="bi bi-heart"></i></button>
+                  <button type="button" class="action-btn js-share" aria-label="اشتراک‌گذاری"><i
+                      class="bi bi-share"></i></button>
+                  <button type="button" class="action-btn" aria-label="مقایسه"><i
+                      class="bi bi-arrow-left-right"></i></button>
+                  <button type="button" class="action-btn" aria-label="نمودار قیمت"><i
+                      class="bi bi-graph-up"></i></button>
+                </div>
+                <div class="swiper gallery-main">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="/images/p.gallery1.jpg" alt="">
+                    </div>
+                    <div class="swiper-slide"><img src="/images/p.gallery2.jpg" alt=""></div>
+                    <div class="swiper-slide"><img src="/images/p.gallery3.jpg" alt=""></div>
+                    <div class="swiper-slide"><img src="/images/p.gallery4.webp" alt=""></div>
+                    <div class="swiper-slide"><img src="/images/p.gallery5.jpg" alt=""></div>
+                  </div>
+                  <div class="swiper-pagination"></div>
+                </div>
+              </div>
+              <div class="swiper gallery-thumbs">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide"><img src="/images/p.gallery1.jpg" alt=""></div>
+                  <div class="swiper-slide"><img src="/images/p.gallery2.jpg" alt=""></div>
+                  <div class="swiper-slide"><img src="/images/p.gallery3.jpg" alt=""></div>
+                  <div class="swiper-slide"><img src="/images/p.gallery4.webp" alt=""></div>
+                   <div class="swiper-slide"><img src="/images/p.gallery5.jpg" alt=""></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ستون ۲: اطلاعات محصول -->
+          <div class="col-12 col-md-7 col-lg-6">
+            <div class="product-meta">برند: <a href="#">رولاکس</a> / <a href="#">داروی گیاهی</a></div>
+            <h1 class="product-title">پودر رولاکس پلاس</h1>
+            <div class="product-en" dir="ltr">Rolax Plus</div>
+
+            <div class="d-flex flex-wrap justify-content-between gap-2 product-meta mb-3">
+              <span>وزن: ۲۸۳ گرم</span>
+              <span><i class="bi bi-star-fill text-primary"></i> ۴.۵ (امتیاز )</span>
+            </div>
+
+            <fieldset class="mb-3">
+              <legend class="block-title">رنگ: <span class="js-color-name">قهوه‌ای</span></legend>
+              <div class="color-list">
+                <input type="radio" name="color" id="c1" value="قهوه‌ای" checked><label for="c1"
+                  style="--swatch:#7a4a0a" title="قهوه‌ای"></label>
+                <input type="radio" name="color" id="c2" value="سبز"><label for="c2" style="--swatch:#16e45a"
+                  title="سبز"></label>
+                <input type="radio" name="color" id="c3" value="سفید"><label for="c3" style="--swatch:#e4e4e4"
+                  title="سفید"></label>
+                <input type="radio" name="color" id="c4" value="قرمز"><label for="c4" style="--swatch:#e8101c"
+                  title="قرمز"></label>
+                <input type="radio" name="color" id="c5" value="خاکستری"><label for="c5" style="--swatch:#999"
+                  title="خاکستری"></label>
+                <input type="radio" name="color" id="c6" value="آبی"><label for="c6" style="--swatch:#0a3cf0"
+                  title="آبی"></label>
+              </div>
+            </fieldset>
+
+            <div class="d-flex justify-content-between align-items-center">
+              <h2 class="block-title">توضیحات</h2>
+              <button type="button" class="link-btn js-more" aria-expanded="false" aria-controls="short-desc">مشاهده
+                بیشتر</button>
+            </div>
+            <p class="short-desc" id="short-desc">پودر رولاکس پلاس یک فرآورده گیاهی است که از ترکیب فیبرهای طبیعی تهیه
+              شده است. این متن نمونه است و باید با توضیحات واقعی محصول جایگزین شود. مصرف همراه با آب کافی توصیه می‌شود.
+              پیش از مصرف، برچسب محصول را مطالعه کنید و در صورت داشتن بیماری زمینه‌ای با پزشک مشورت کنید. محصول را در
+              جای خشک و خنک و دور از دسترس کودکان نگه دارید.</p>
+
+            <h2 class="block-title mt-3">ویژگی‌ها</h2>
+            <div class="row row-cols-2 row-cols-sm-4 g-2">
+              <div class="col">
+                <div class="feature"><span>روش مصرف</span><b>خوراکی</b></div>
+              </div>
+              <div class="col">
+                <div class="feature"><span>شکل محصول</span><b>پودر</b></div>
+              </div>
+              <div class="col">
+                <div class="feature"><span>مناسب برای</span><b>بزرگسالان</b></div>
+              </div>
+              <div class="col">
+                <div class="feature"><span>کشور سازنده</span><b>ایران</b></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ستون ۳: باکس خرید -->
+          <div class="col-12 col-lg-3">
+            <aside class="buy-box">
+              <div class="countdown" data-hours="86">
+                <span class="countdown-label"><i class="bi bi-percent"></i> فروش ویژه</span>
+                <div class="countdown-units">
+                  <span><b data-unit="s">۰۰</b>ثانیه</span>
+                  <span><b data-unit="m">۰۰</b>دقیقه</span>
+                  <span><b data-unit="h">۰۰</b>ساعت</span>
+                  <span><b data-unit="d">۰۰</b>روز</span>
+                </div>
+              </div>
+
+              <div class="buy-row"><i class="bi bi-shield-check"></i> گارانتی :سام سرویس</div>
+              <div class="buy-row"><i class="bi bi-truck"></i> آماده ارسال</div>
+
+              <div class="d-flex justify-content-between align-items-end my-3">
+                <span class="product-meta">قیمت:</span>
+                <div class="text-end">
+                  <del class="price-old">۱۷۵,۰۰۰</del>
+                  <div class="price">۱۵۷,۵۰۰ ریال</div>
+                </div>
+              </div>
+
+              <button type="button" class="btn btn-primary w-100 js-add-cart"><i class="bi bi-cart-plus"></i>
+                <span>افزودن به سبد خرید</span></button>
+
+              <div class="buy-row mt-3"><i class="bi bi-telephone"></i>  برای مشاوره با شماره ۰۹۱۱۰۰۰۱۳۷۰ تماس بگیرید
+              </div>
+
+              <div class="product-meta mt-3">اشتراک در پیام‌رسان‌ها</div>
+              <div class="social-row">
+                <a href="#" aria-label="تلگرام"><i class="bi bi-telegram"></i></a>
+                <a href="#" aria-label="واتساپ"><i class="bi bi-whatsapp"></i></a>
+                <a href="#" aria-label="اینستاگرام"><i class="bi bi-instagram"></i></a>
+              </div>
+            </aside>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,227 @@
+.product-hero {
+    padding:2rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.product-meta {
+    font-size: .75rem;
+    color: var(--color-muted);
+}
+
+.product-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: .5rem 0 0;
+}
+
+.product-en {
+    font-size: .75rem;
+    color: var(--color-muted);
+    text-align: right;
+    margin-bottom: .75rem;
+}
+.block-title {
+    float: none;
+    font-size: .85rem;
+    font-weight: 700;
+    margin-bottom: .5rem;
+}
+
+.gallery {
+    min-width: 0;
+}
+.gallery-stage {
+    position: relative;
+    background: var(--color-surface-soft);
+    border-radius: var(--radius-md);
+}
+.gallery-main img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: contain;
+    padding: 1rem 1rem 2rem;
+}
+.gallery-actions {
+    position: absolute;
+    top: .5rem;
+    inset-inline-start: .5rem;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+}
+.gallery-actions {
+    opacity: 0;
+    transform: translateX(50px);
+    transition: 0.4s all;
+  }
+
+  .gallery-stage:hover .gallery-actions {
+    opacity: 1;
+    transform: translateX(0);
+  }
+.action-btn {
+    width: 32px;
+    height: 32px;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--color-muted);
+}
+.action-btn:hover,
+.action-btn[aria-pressed="true"] {
+    background: #fff;
+    color: var(--color-accen--color-primary-darkt);
+}
+.gallery-thumbs {
+    margin-top: .5rem;
+}
+.gallery-thumbs .swiper-slide {
+    cursor: pointer;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    padding: 4px;
+}
+.gallery-thumbs .swiper-slide-thumb-active {
+    border-color: var(--color-primary);
+}
+.gallery-thumbs img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: contain;
+}
+.color-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+}
+.color-list input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+.color-list label {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--swatch);
+    cursor: pointer;
+    border: 3px solid #fff;
+    box-shadow: 0 0 0 1px var(--color-border);
+}
+.color-list input:checked+label {
+    box-shadow: 0 0 0 2px var(--color-primary);
+}
+.color-list input:focus-visible+label {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+.link-btn {
+    border: 0;
+    background: none;
+    padding: 0;
+    font-size: .75rem;
+    color: var(--color-primary);
+}
+
+.short-desc {
+    font-size: .8rem;
+    line-height: 2;
+    text-align: justify;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.short-desc.is-open {
+    display: block;
+}
+
+.feature {
+    height: 100%;
+    text-align: center;
+    font-size: .75rem;
+    padding: .5rem;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+}
+
+.feature span {
+    display: block;
+    color: var(--color-muted);
+}
+
+.buy-box {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: .75rem;
+}
+
+.countdown {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem;
+    background: var(--color-primary-soft);
+    border-radius: var(--radius-md);
+    padding: .5rem;
+}
+
+.countdown-label {
+    font-size: .75rem;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.countdown-units {
+    display: flex;
+    gap: .25rem;
+    direction: ltr;
+    margin-inline-start: auto;
+}
+
+.countdown-units span {
+    min-width: 36px;
+    text-align: center;
+    font-size: .6rem;
+    background: #fff;
+    border-radius: 6px;
+    padding: 2px;
+}
+
+.countdown-units b {
+    display: block;
+    font-size: .8rem;
+    color: var(--color-primary);
+}
+
+.buy-row {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-size: .75rem;
+    padding: .75rem 0;
+    border-bottom: 1px solid var(--color-border);
+}
+.buy-row i{
+  font-size: 18px;
+}
+
+.price-old {
+    font-size: .75rem;
+    color: var(--color-muted);
+}
+.price {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-price);
+}
+.social-row {
+    display: flex;
+    gap: 1rem;
+    font-size: 1.4rem;
+    margin-top: .5rem;
+}
