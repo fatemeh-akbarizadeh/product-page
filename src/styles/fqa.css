@@ -1,0 +1,28 @@
+.accordion {
+    --bs-accordion-border-width: 0;
+}
+
+.accordion-item {
+    margin-bottom: .5rem;
+}
+
+.accordion-header {
+    margin: 0;
+}
+
+.accordion-button {
+    font-size: .8rem;
+    background: var(--color-surface-soft);
+    border-radius: var(--radius-md) !important;
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--color-primary);
+    background: var(--color-surface-soft);
+    box-shadow: none;
+}
+
+.accordion-body {
+    font-size: .8rem;
+    line-height: 2;
+}

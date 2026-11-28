@@ -1,0 +1,55 @@
+#questions {
+    border-bottom: 1px solid var(--color-border);
+    padding: 1rem;
+}
+.content-section .question-note {
+    font-size: .7rem;
+    color: var(--color-muted);
+    margin-bottom: .5rem;
+}
+.ask-btn {
+    font-size: .8rem;
+}
+
+.question-form {
+    font-size: .8rem;
+}
+
+.question-item {
+    padding-bottom: 1rem;
+}
+
+.message {
+    display: flex;
+    gap: .75rem;
+}
+
+.message>i {
+    font-size: 1.8rem;
+    line-height: 1;
+}
+
+.content-section .message p {
+    margin: 0;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+.answer {
+    margin-top: .75rem;
+    margin-inline-start: 2.5rem;
+}
+.answer-name {
+    font-size: .75rem;
+    font-weight: 700;
+}
+.text-btn {
+    border: 0;
+    background: none;
+    padding: 0;
+    font-size: .75rem;
+    color: var(--color-primary);
+}
+.reply-btn {
+    margin-top: .25rem;
+    margin-inline-start: 2.5rem;
+}

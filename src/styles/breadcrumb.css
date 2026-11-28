@@ -1,22 +1,19 @@
 .breadcrumb-wrapper {
-  padding: 1rem 0;
-}
+ padding: 0.3rem;
 
+}
 .breadcrumb {
   margin-bottom: 0;
   font-size: 0.75rem;
   color: var(--color-muted);
 }
-
 .breadcrumb-item a {
   color: var(--color-muted);
   transition: color 0.2s;
 }
-
 .breadcrumb-item a:hover {
   color: var(--color-primary);
 }
-
 .breadcrumb-item.active {
   color: var(--color-text);
 }

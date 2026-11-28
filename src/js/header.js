@@ -1,4 +1,3 @@
-
 const cityText = document.querySelector('.city-label')
 const cityItems = document.querySelectorAll('.city-item')
 
@@ -26,7 +25,7 @@ for (const item of cityItems) {
   })
 }
 
-//search
+
 const searchForm = document.querySelector('.search')
 const searchInput = document.querySelector('.search-input')
 const clearButton = document.querySelector('.search-clear')

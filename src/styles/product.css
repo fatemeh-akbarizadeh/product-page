@@ -2,19 +2,17 @@
     padding:2rem;
     border: 1px solid var(--color-border);
     border-radius: var(--radius-lg);
+    margin: 1rem;
 }
-
 .product-meta {
     font-size: .75rem;
     color: var(--color-muted);
 }
-
 .product-title {
     font-size: 1.25rem;
     font-weight: 700;
     margin: .5rem 0 0;
 }
-
 .product-en {
     font-size: .75rem;
     color: var(--color-muted);
@@ -73,7 +71,7 @@
 .action-btn:hover,
 .action-btn[aria-pressed="true"] {
     background: #fff;
-    color: var(--color-accen--color-primary-darkt);
+    color: var(--color-accent);
 }
 .gallery-thumbs {
     margin-top: .5rem;
@@ -126,13 +124,14 @@
     font-size: .75rem;
     color: var(--color-primary);
 }
-
 .short-desc {
     font-size: .8rem;
     line-height: 2;
     text-align: justify;
     display: -webkit-box;
     -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    line-clamp: 4;
     overflow: hidden;
 }
 .short-desc.is-open {
@@ -175,14 +174,12 @@
     font-weight: 700;
     color: var(--color-primary);
 }
-
 .countdown-units {
     display: flex;
     gap: .25rem;
     direction: ltr;
     margin-inline-start: auto;
 }
-
 .countdown-units span {
     min-width: 36px;
     text-align: center;
@@ -191,7 +188,6 @@
     border-radius: 6px;
     padding: 2px;
 }
-
 .countdown-units b {
     display: block;
     font-size: .8rem;

@@ -1,0 +1,72 @@
+.shop-panel {
+    font-size: .85rem;
+}
+button.icon-btn {
+    cursor: pointer;
+}
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    padding: .75rem 0;
+    border-bottom: 1px solid var(--color-border);
+}
+.cart-item img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+.cart-title {
+    font-weight: 700;
+}
+.qty {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    margin-top: .25rem;
+}
+.qty button {
+    width: 28px;
+    height: 28px;
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+}
+.qty button:disabled {
+    opacity: .35;
+}
+.summary {
+    margin: 1rem 0;
+}
+.summary div {
+    display: flex;
+    justify-content: space-between;
+    padding: .3rem 0;
+}
+.empty {
+    text-align: center;
+    padding: 3rem 0;
+}
+.empty i {
+    font-size: 3rem;
+}
+.app-toast {
+    position: fixed;
+    bottom: 1.5rem;
+    left: 50%;
+    z-index: 2000;
+    padding: .6rem 1.2rem;
+    font-size: .85rem;
+    color: #fff;
+    background: var(--color-primary-dark);
+    border-radius: var(--radius-pill);
+    transform: translate(-50%, 1rem);
+    opacity: 0;
+    pointer-events: none;
+    transition: .25s;
+    white-space: nowrap;
+}
+.app-toast.show {
+    transform: translate(-50%, 0);
+    opacity: 1;
+}

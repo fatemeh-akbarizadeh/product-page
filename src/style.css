@@ -5,7 +5,7 @@
   --color-accent: #e0343a;
   --color-price: #d62839;
   --color-text: #2b2f36;
-  --color-muted: #7b8494;
+  --color-muted: #686e77;
   --color-border: #eeeff3;
   --color-surface-soft: #f4f6fa;
   --radius-md: 12px;
@@ -22,14 +22,12 @@
   --bs-link-color: var(--color-primary);
   --bs-link-color-rgb: 39, 85, 160;
 }
-
 a {
   text-decoration: none;
 }
 html {
   scroll-behavior: smooth;
 }
-
 img {
   max-width: 100%;
   height: auto;
