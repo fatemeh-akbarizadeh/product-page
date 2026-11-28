@@ -6,14 +6,14 @@
 
 پیش‌نیاز: Node.js
 
-npm install
+npm install,
 npm run dev
 
 سپس آدرس نمایش‌داده‌شده (معمولاً http://localhost:5173) را در مرورگر باز کنید.
 
 ساخت نسخه نهایی:
 
-npm run build
+npm run build,
 npm run preview
 
 ## تحلیل طرح:
